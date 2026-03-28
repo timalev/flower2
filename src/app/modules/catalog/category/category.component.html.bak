@@ -27,7 +27,7 @@
         ></flower-valley-catalog-item>
       </div>
       <div class="grid w-12">
-        <flower-valley-product-item></flower-valley-product-item>
+        
       </div>
     </div>
   </div>

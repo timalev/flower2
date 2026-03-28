@@ -279,7 +279,8 @@ class Category
         return true;
     }
 
-    public function getList($withSale = true)
+  
+  public function getList($withSale = true)
     {
         $query = $this->dataBase->genSelectQuery($this->table);
         $stmt = $this->dataBase->db->prepare($query[0]);
@@ -296,6 +297,7 @@ class Category
         }
         return $result;
     }
+
 
 
 

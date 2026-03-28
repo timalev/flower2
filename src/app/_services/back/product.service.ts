@@ -20,6 +20,7 @@ export class ProductService extends BaseApiService {
   }
 
   public setProductsOrder(order: ProductOrder[]): Observable<any> {
+	  //console.log(`${this.baseUrl}/${this.apiUrl}/order`);
     return this.http.post(`${this.baseUrl}/${this.apiUrl}/order`, order);
   }
 

@@ -16,6 +16,7 @@ import { DownloadInvoiceComponent } from './components/download-invoice/download
 import { MailsComponent } from './components/mails/mails.component';
 import { SeoComponent } from './components/seo/seo.component';
 import { BranchComponent } from './components/branch/branch.component';
+import { GmenuComponent } from './components/greenmenu/greenmenu.component';
 
 
 const routes: Routes = [
@@ -76,7 +77,7 @@ const routes: Routes = [
         component: SeoComponent,
       },
 	  {
-        path: 'branch',
+        path: 'novyy-filial-zvenigorod',
         component: BranchComponent,
       },
 	  {

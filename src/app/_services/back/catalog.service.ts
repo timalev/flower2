@@ -14,7 +14,7 @@ export class CatalogService extends BaseApiService {
 
   public getItems(isDiscountRequest = false): Observable<Category[]> {
 
-	  //console.log(this.baseUrl + "/" + this.apiUrl + "/list");
+	  console.log(this.baseUrl + "/" + this.apiUrl + "/list");
 
     if (!isDiscountRequest) {
       return this.http.get<Category[]>(`${this.baseUrl}/${this.apiUrl}/list`);

@@ -14,7 +14,7 @@ const routes: Routes = [
       import('./modules/main-page/main-page.module').then((m) => m.MainPageModule),
   },
   {
-    path: 'branch',
+    path: 'novyy-filial-zvenigorod',
     loadChildren: () => import('./modules/branch/branch.module').then((m) => m.BranchModule),
   },
   {

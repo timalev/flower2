@@ -81,12 +81,19 @@
   <div class="contacts" *ngIf="footer">
     <a
       class="whats-app-button p-2"
-      href="https://api.whatsapp.com/send/?phone={{ footer.whatsAppNumber }}"
+      href="https://max.ru/u/f9LHodD0cOJ4RbniPamM4mJTYorXyDJpWPSw61mZPIJcmdt3ZvNcYnK4W-o"
       target="_blank"
     >
-      <span class="pi pi-whatsapp"></span>
-      <div class="pl-2">What'sApp</div>
+	<img src="assets/images/Max_logo.svg" height="20">
+     
+      <div class="pl-2">MAX</div>
     </a>
+	 <a class="whats-app-button p-2 telegram-style"  href="https://t.me/flowervalley109" target="_blank">
+    <span class="pi pi-telegram" style="font-size: 20px"></span>
+    <div class="pl-2">Telegram</div>
+  </a>
+
+
     <div class="phone" *ngFor="let phone of footer.phones">
       <span class="pi pi-phone"></span>
       <a type="tel" href="tel:{{ phone }}">{{ phone }}</a>

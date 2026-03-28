@@ -5,6 +5,7 @@ export const environment = {
   dadataUrl: 'https://suggestions.dadata.ru/suggestions/api/4_1/rs',
   //baseUrl: 'https://test.flowervalley.ru/back',
   baseUrl: 'https://flowervalley.ru/back',
+  //baseUrl: 'https://rieltorov.net/back',
 };
 
 // В значении по ключу BaseUrl должен лежать путь до бэка проекта, на том же домене, где размещен сам сайт

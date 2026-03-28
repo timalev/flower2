@@ -1,0 +1,108 @@
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+--
+-- База данных: `flowerwall_flowervalley`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Структура таблицы `Sale`
+--
+-- Создание: Дек 22 2023 г., 16:21
+--
+
+DROP TABLE IF EXISTS `Sale`;
+CREATE TABLE `Sale` (
+  `id` int(10) NOT NULL,
+  `img` varchar(255) NOT NULL,
+  `title` varchar(255) NOT NULL,
+  `description` text NOT NULL,
+  `productId` varchar(20) CHARACTER SET utf8 COLLATE utf8_bin DEFAULT NULL,
+  `discount` float DEFAULT NULL,
+  `categoryId` int(10) DEFAULT NULL,
+  `order` int(10) DEFAULT NULL,
+  `isVisible` bit(1) NOT NULL DEFAULT b'1',
+  `isActive` bit(1) NOT NULL DEFAULT b'1'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+--
+-- Индексы сохранённых таблиц
+--
+
+--
+-- Индексы таблицы `Sale`
+--
+ALTER TABLE `Sale`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `productId` (`productId`),
+  ADD KEY `categoryId` (`categoryId`);
+
+--
+-- AUTO_INCREMENT для сохранённых таблиц
+--
+
+--
+-- AUTO_INCREMENT для таблицы `Sale`
+--
+ALTER TABLE `Sale`
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT;
+COMMIT;
+
+
+
+
+
+
+
+
+
+
+CREATE TABLE `Sale` (
+  `id` int(10) NOT NULL,
+  `img` varchar(255) NOT NULL,
+  `title` varchar(255) NOT NULL,
+  `description` text NOT NULL,
+  `productId` varchar(20) CHARACTER SET utf8 COLLATE utf8_bin DEFAULT NULL,
+  `discount` float DEFAULT NULL,
+  `categoryId` int(10) DEFAULT NULL,
+  `order` int(10) DEFAULT NULL,
+  `isVisible` bit(1) NOT NULL DEFAULT b'1',
+  `isActive` bit(1) NOT NULL DEFAULT b'1'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+--
+-- Дамп данных таблицы `Sale`
+--
+
+INSERT INTO `Sale` (`id`, `img`, `title`, `description`, `productId`, `discount`, `categoryId`, `order`, `isVisible`, `isActive`) VALUES
+(11, 'https://flowervalley.ru/back/SaleImages/624b31608b8ad_ВИОЛА!!!.JPG', 'Скидка на рассаду однолетних цветов 15%', 'На всю рассаду однолетних цветов действует скидка 15%', NULL, 15, 2, 3, b'1', b'1'),
+(15, 'http://flowervalley.ru/back/SaleImages/62872afd300d5_veronika-kolosistaya-blyu-buket1_04df9e4aa6f889122730209a96680690.jpeg', 'Скидка на грунт', 'Скидка 20 рублей', '00~Pvjh01MFW', 530, 13, 5, b'1', b'1'),
+(17, 'http://flowervalley.ru/back/SaleImages/62872aee3f960_f_f6f4cb9ef6_ee82199364c81721908bbeac44ba2f0e.jfif', 'Скидка на Агератум Алоха Вайт', 'Скидка 3 рубля', '00~Pvjh01MTx', 20, 8, 2, b'1', b'1'),
+(18, 'http://flowervalley.ru/back/SaleImages/62872adf1253d_f_16e9ebf969_29321f8dd5ccf0c7577f47e65c9a6538.jpg', 'СКИДКИ НА ВСЁ', 'СКИДКИ НА ВСЕ ТОВАРЫ В ЧЕСТЬ ЛЕТА', NULL, 0, 1, 1, b'1', b'1');
+
+--
+-- Индексы сохранённых таблиц
+--
+
+--
+-- Индексы таблицы `Sale`
+--
+ALTER TABLE `Sale`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `productId` (`productId`),
+  ADD KEY `categoryId` (`categoryId`);
+
+--
+-- AUTO_INCREMENT для сохранённых таблиц
+--
+
+--
+-- AUTO_INCREMENT для таблицы `Sale`
+--
+ALTER TABLE `Sale`
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=19;
+COMMIT;

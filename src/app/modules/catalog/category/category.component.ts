@@ -131,7 +131,9 @@ export class CategoryComponent implements OnInit {
       this.seoService.updateTitle(this.category.name);
       this.seoService.updateKeywords(this.category.name.split(' ').join(','));
       this.seoService.updateDescription('Товары категории - ' + this.category.name);
-      const sub = this.catalogService
+      
+	  
+	  const sub = this.catalogService
         .getItemById<Category>(this.category.id)
         .subscribe((category) => {
           this.products =
@@ -189,6 +191,9 @@ export class CategoryComponent implements OnInit {
             productCategoryId: this.products[i].productCategoryId,
           });
         }
+
+		console.log(order);
+
         this.productService.setProductsOrder(order).subscribe();
       } else {
         const order: CategoryOrder[] = [];

@@ -156,7 +156,7 @@ export class OrderConfirmationComponent implements OnDestroy {
     const order = this.getOrderData();
     if (this.clientType === 'entity') {
 
-		console.log("pizda: 3");
+		console.log("teest: 3");
       if (isFormInvalid(this.entityData)) return;
       this.isInvoiceLoading = true;
       this.messageService.add(orderWarnMessage);
@@ -295,8 +295,8 @@ export class OrderConfirmationComponent implements OnDestroy {
 
       this.bpService
         .sendInvoiceToTelepak(invoiceId, {
-          //report_name: 'Счет с образцом п. п. + печать подпись',
-		  report_name: 'Счет с образцом п. п.',
+          report_name: 'Счет с образцом п. п. + печать подпись',
+		  //report_name: 'Счет с образцом п. п.',
           send_with_stamp: true,
         })
 	

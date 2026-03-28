@@ -8,6 +8,7 @@ export const environment = {
   bpId: '3275c3846e5d8664755009569d6ff51e',
   dadataUrl: 'https://suggestions.dadata.ru/suggestions/api/4_1/rs',
   baseUrl: 'https://flowervalley.ru/back',
+//	   baseUrl: 'https://rieltorov.net/back',
 };
 
 // В значении по ключу BaseUrl должен лежать путь до бэка проекта, на том же домене, где размещен сам сайт

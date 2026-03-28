@@ -75,9 +75,9 @@ export class StaticMenuService {
     {
       label: 'Филиал',
       icon: 'pi pi-info-circle',
-      routerLink: 'branch',
+      routerLink: 'novyy-filial-zvenigorod',
     },
-		   {
+    {
       label: 'Зеленое меню',
       icon: 'pi pi-info-circle',
       routerLink: 'greenmenu',

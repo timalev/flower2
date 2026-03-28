@@ -9,7 +9,9 @@ import { catchError } from 'rxjs/operators';
 
 @Injectable()
 export class BusinessPackService {
-  private _selfId = '00~Pvjh00003';
+  //private _selfId = '00~Pvjh00003';
+  private _selfId = '01MKM6d000A4';
+
   private _boxVolume = '00~Pvjh0000F';
   private _deliveryVolume = '00~Pvjh00Iyr';
   private baseId = environment.bpId;
@@ -67,7 +69,14 @@ export class BusinessPackService {
 
   public createInvoice(invoice: Invoice): Observable<any> {
 
-	 // console.log(this.baseUrl + '/doc-invoice');
+	 
+	 console.log('levend:');
+
+	 console.log(this.baseUrl + '/doc-invoice');
+
+
+	 console.log(invoice);
+
 
     return this.http.post<any>(`${this.baseUrl}/doc-invoice`, invoice);
   }
@@ -85,7 +94,7 @@ export class BusinessPackService {
     params: { report_name: string; send_with_stamp: boolean },
   ): Observable<{ id: string }> {
 
-
+     console.log('tima_invoice');
 	  console.log(params);
 
 
