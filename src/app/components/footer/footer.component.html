@@ -5,8 +5,39 @@
       <div class="flex flex-column justify-content-between h-100 pt-2">
         <span class="w-8">{{ footer.title }}</span>
         <span>{{ footer.subTitle }}</span>
+
+
+
+
+
+
+<!--
+	   <span>
+<br>
+		<img src="assets/images/qr.jpg"  border=0>
+<br>Информационный канал Агрофирмы <br>(Подписывайтесь)
+</span>
+	-->  
+
+
+
+
+
         <ng-container *ngTemplateOutlet="roots"></ng-container>
+
+
+
+
+
       </div>
+
+<div class="desktop-only"><br>
+  <img src="assets/images/qr2.png"   border=0>
+     <br><font color=#ffffff>Информационный канал<br> Агрофирмы (Подписывайтесь)</font>
+</div>
+
+
+
     </div>
     <div>
       <div class="footer__menu">
@@ -79,6 +110,34 @@
 
 <ng-template #contacts>
   <div class="contacts" *ngIf="footer">
+
+<!-- блок для пк -->
+<div class="desktop-only">
+   <a
+      class="whats-app-button p-2"
+      href="https://max.ru/u/f9LHodD0cOJ4RbniPamM4mJTYorXyDJpWPSw61mZPIJcmdt3ZvNcYnK4W-o"
+      target="_blank"
+    >
+	<img src="assets/images/Max_logo.svg" height="20">
+     
+      <div class="pl-2">MAX</div>
+    </a><br>
+	 <a class="whats-app-button p-2 telegram-style"  href="https://t.me/flowervalley109" target="_blank">
+    <span class="pi pi-telegram" style="font-size: 20px"></span>
+    <div class="pl-2">Telegram</div>
+  </a>
+</div>
+<!-- блок для пк конец -->
+
+  <!-- блок для мобильной версии -->
+
+
+
+<div class="mobile-only">
+
+  <table cellpadding=6>
+  <tr>
+	<td valign=top>
     <a
       class="whats-app-button p-2"
       href="https://max.ru/u/f9LHodD0cOJ4RbniPamM4mJTYorXyDJpWPSw61mZPIJcmdt3ZvNcYnK4W-o"
@@ -92,6 +151,23 @@
     <span class="pi pi-telegram" style="font-size: 20px"></span>
     <div class="pl-2">Telegram</div>
   </a>
+
+
+</td>
+	<td valign=top> 
+	  <img src="assets/images/qr2.png" style="height: 130px;"  border=0>
+      </td><td valign=top>  <!--<font color=#ffffff>Информационный канал Агрофирмы (Подписывайтесь)</font>--></td>
+  </tr>
+  </table>
+</div>
+
+
+
+  <!-- блок для мобильной версии конец -->
+
+
+
+
 
 
     <div class="phone" *ngFor="let phone of footer.phones">

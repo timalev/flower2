@@ -1,5 +1,6 @@
-import { Component, OnInit, ViewChild } from '@angular/core';
+import { Component, OnInit, EventEmitter, Output, ViewChild } from '@angular/core';
 import { ProductService } from '../../../_services/back/product.service';
+import { ConfirmationService } from 'primeng/api';
 import { Product } from '../../../_models/product';
 import { Table } from 'primeng/table';
 import { MessageService } from 'primeng/api';
@@ -26,8 +27,12 @@ export class PricesComponent implements OnInit {
   public isButtonLoading: boolean = false;
   public textGroup: FormGroup;
 
+  @Output()
+  private productDeleted: EventEmitter<any> = new EventEmitter<any>();
+
   constructor(
     private productService: ProductService,
+	private confirmationService: ConfirmationService,
     private staticData: StaticDataService,
     private fb: FormBuilder,
     private ms: MessageService,
@@ -133,4 +138,40 @@ export class PricesComponent implements OnInit {
   public createPriceList(): void {
     this.router.navigate(['admin/prices/individual']);
   }
+
+
+   public deleteProduct(id: string): void {
+    this.confirmationService.confirm({
+      header: 'Подтвердите удаление товара',
+      message: `Вы действительно хотите удалить товар`,
+      accept: () => {
+
+//console.log(this);
+
+		//  alert(id);
+
+
+
+        if (id) {
+
+			 
+
+
+
+          this.productService.deleteItem(id).subscribe(() => {
+			  this.goods = this.goods.filter(product => product.id !== id);
+            this.productDeleted.emit();
+          });
+     
+		
+		
+		}
+
+
+
+
+      },
+    });
+  }
+
 }

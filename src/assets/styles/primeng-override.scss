@@ -164,3 +164,19 @@
     }
   }
 }
+
+
+
+.mobile-only {
+  display: none !important;
+}
+
+/* Если экран меньше 768px */
+@media screen and (max-width: 767px) {
+  .desktop-only {
+    display: none !important; /* Скрываем ПК блок */
+  }
+  .mobile-only {
+    display: block !important; /* Показываем мобильный блок */
+  }
+}

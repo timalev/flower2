@@ -122,7 +122,18 @@
     </ng-template>
     <ng-template pTemplate="body" let-product let-editing="editing" let-ri="rowIndex">
       <tr class="product" [pEditableRow]="product">
+	    <td>
+		   	 <p-button
+      class="w-12"
+      styleClass="w-12 p-button-danger"
+      label="Удалить"
+      (onClick)="deleteProduct(product.id)"
+    ></p-button>
+
+		</td>
         <td class="product__name">
+
+		
           <p-cellEditor>
             <ng-template pTemplate="input">
               <input pInputText type="text" [(ngModel)]="product.name" required />
